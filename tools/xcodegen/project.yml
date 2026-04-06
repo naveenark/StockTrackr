@@ -1,0 +1,29 @@
+name: StockTrackr
+
+attributes:
+  ORGANIZATIONNAME: Naveena
+
+include:
+  - path: packages.yml
+    relativePaths: false
+  - path: app.yml
+    relativePaths: false
+
+configs:
+  Debug: debug
+  Staging: staging
+  Release: release
+
+settings:
+  base:
+    SWIFT_VERSION: 6.0
+    VERSIONING_SYSTEM: apple-generic
+options:
+  bundleIdPrefix: com.naveena
+  deploymentTarget:
+    iOS: "17.0"
+  groupOrdering:
+    - order: [StockTrackr, Configs]
+    - pattern: 'StockTrackr'
+      order: [App, Resources]
+

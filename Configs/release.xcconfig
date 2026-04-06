@@ -1,0 +1,16 @@
+#include "base.xcconfig"
+
+// Optimization and debugging
+SWIFT_OPTIMIZATION_LEVEL = -Owholemodule
+DEBUG_INFORMATION_FORMAT = dwarf-with-dsym
+GCC_GENERATE_DEBUGGING_SYMBOLS = YES
+
+// Preprocessor
+GCC_PREPROCESSOR_DEFINITIONS = NDEBUG=1 $(inherited)
+
+// Code signing
+CODE_SIGN_IDENTITY = iPhone Distribution
+
+// Logging and diagnostics
+ENABLE_NS_ASSERTIONS = NO
+OTHER_SWIFT_FLAGS = $(inherited) -DRELEASE

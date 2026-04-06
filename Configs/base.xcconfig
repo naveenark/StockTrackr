@@ -1,0 +1,15 @@
+// Build system
+SWIFT_VERSION = 6.0
+
+// Architectures
+ARCHS = $(ARCHS_STANDARD)
+VALID_ARCHS = arm64 arm64_32 armv7k x86_64
+
+GENERATE_INFOPLIST_FILE = YES
+
+PRODUCT_NAME = StockTrackr
+
+APP_BUNDLE_IDENTIFIER = com.naveena.stocktrackr
+
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 1

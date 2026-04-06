@@ -1,0 +1,4 @@
+packages:
+  XCStringsToolPlugin:
+    url: https://github.com/liamnichols/xcstrings-tool-plugin.git
+    exactVersion: 1.1.0

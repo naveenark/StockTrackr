@@ -1,0 +1,87 @@
+targets:
+  StockTrackr:
+    type: application
+    platform: iOS
+    configFiles:
+      Debug: ../../Configs/debug.xcconfig
+      Staging: ../../Configs/stage.xcconfig
+      Release: ../../Configs/release.xcconfig
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: "$(APP_BUNDLE_IDENTIFIER)"
+        PRODUCT_NAME: "$(PRODUCT_NAME)"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    buildToolPlugins:
+      - plugin: XCStringsToolPlugin
+        package: XCStringsToolPlugin
+    sources:
+      - path: ../../StockTrackr
+        excludes:
+          - "**/Info.plist"
+      - path: ../../Configs
+        type: group
+
+    preBuildScripts:
+       - name: SwiftLint
+         script: |
+          export PATH="$PATH:/opt/homebrew/bin"
+          if which mint > /dev/null; then
+            if mint run realm/SwiftLint --version > /dev/null 2>&1; then
+              mint run realm/SwiftLint --strict --config .swiftlint.yml
+            else
+              echo "warning: SwiftLint not installed via Mint"
+              exit 0
+            fi
+          else
+            echo "warning: Mint not installed"
+            exit 0
+          fi
+         basedOnDependencyAnalysis: false
+
+       - name: SwiftFormat
+         script: |
+          export PATH="$PATH:/opt/homebrew/bin"
+          if which mint > /dev/null; then
+            if mint run nicklockwood/SwiftFormat --version > /dev/null 2>&1; then
+              mint run nicklockwood/SwiftFormat --lint . --swiftversion 6.0
+            else
+              echo "warning: SwiftFormat not installed via Mint"
+              exit 0
+            fi
+          else
+            echo "warning: Mint not installed"
+            exit 0
+          fi
+         basedOnDependencyAnalysis: false
+  # Unit Test Target
+  StockTrackrTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: ../../StockTrackrTests
+    dependencies:
+      - target: StockTrackr
+    settings:
+      base:
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/StockTrackr.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/StockTrackr"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        PRODUCT_BUNDLE_IDENTIFIER: "$(PRODUCT_BUNDLE_IDENTIFIER).tests"
+schemes:
+  StockTrackr:
+    build:
+      targets:
+        StockTrackr: [run, test, archive]
+        StockTrackrTests: [test]
+    run:
+      config: Debug
+      commandLineArguments:
+        "-FIRDebugEnabled": true
+    test:
+      config: Debug
+      targets:
+        - StockTrackrTests
+      gatherCoverageData: true
+      coverageTargets:
+        - StockTrackr
+    archive:
+      config: Release
