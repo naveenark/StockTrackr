@@ -25,5 +25,5 @@ options:
   groupOrdering:
     - order: [StockTrackr, Configs]
     - pattern: 'StockTrackr'
-      order: [App, Resources]
+      order: [App, Core, Data, Domain, Resources]
 
