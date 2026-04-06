@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>AppConfiguration</key>
+    <dict>
+        <key>WEBSOCKET_URL</key>
+        <string>$(WEBSOCKET_URL)</string>
+        <key>PRICE_UPDATE_INTERVAL</key>
+        <string>$(PRICE_UPDATE_INTERVAL)</string>
+        <key>WEBSOCKET_PING_INTERVAL</key>
+        <string>$(WEBSOCKET_PING_INTERVAL)</string>
+        <key>MAX_RECONNECT_ATTEMPTS</key>
+        <string>$(MAX_RECONNECT_ATTEMPTS)</string>
+    </dict>
+</dict>
+</plist>
