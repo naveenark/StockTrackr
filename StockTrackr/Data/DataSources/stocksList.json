@@ -3,81 +3,98 @@
     "symbol": "AAPL",
     "name": "Apple Inc.",
     "description": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories worldwide.",
-    "basePrice": 178.5
+    "currentPrice": 178.5,
+    "previousPrice": 178.5,
   },
   {
     "symbol": "GOOGL",
     "name": "Alphabet Inc.",
     "description": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America.",
-    "basePrice": 141.25
+    "currentPrice": 141.25,
+    "previousPrice": 141.25
   },
   {
     "symbol": "MSFT",
     "name": "Microsoft Corp.",
     "description": "Microsoft Corporation develops, licenses, and supports software, services, devices, and solutions worldwide.",
-    "basePrice": 378.9
+    "currentPrice": 378.9,
+    "previousPrice": 378.9
   },
   {
     "symbol": "AMZN",
     "name": "Amazon.com Inc.",
     "description": "Amazon.com, Inc. engages in the retail sale of consumer products and subscriptions through online and physical stores.",
-    "basePrice": 178.75
+    "currentPrice": 178.75,
+    "previousPrice": 178.75
   },
   {
     "symbol": "NVDA",
     "name": "NVIDIA Corp.",
     "description": "NVIDIA Corporation provides graphics, and compute and networking solutions in the United States, Taiwan, China, and internationally.",
-    "basePrice": 875.3
+    "currentPrice": 875.3,
+    "previousPrice": 875.3
   },
   {
     "symbol": "TSLA",
     "name": "Tesla Inc.",
     "description": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems.",
-    "basePrice": 245.6
+    "currentPrice": 245.6,
+    "previousPrice": 245.6
   },
   {
     "symbol": "META",
     "name": "Meta Platforms",
     "description": "Meta Platforms, Inc. engages in the development of products that enable people to connect and share through mobile devices and computers.",
-    "basePrice": 505.25
+    "currentPrice": 505.25,
+    "previousPrice": 505.25
   },
   {
     "symbol": "BRK.B",
     "name": "Berkshire Hathaway",
     "description": "Berkshire Hathaway Inc., through its subsidiaries, engages in insurance, freight rail transportation, and utility businesses.",
-    "basePrice": 408.15
+    "currentPrice": 408.15,
+    "previousPrice": 408.15,
   },
   {
     "symbol": "JPM",
     "name": "JPMorgan Chase",
     "description": "JPMorgan Chase & Co. operates as a financial services company worldwide in four segments.",
-    "basePrice": 198.4
+    "currentPrice": 198.4,
+    "previousPrice": 198.4
   },
   {
     "symbol": "V",
     "name": "Visa Inc.",
     "description": "Visa Inc. operates as a payments technology company worldwide.",
-    "basePrice": 279.85
+    "currentPrice": 279.85,
+    "previousPrice": 279.85
   },
   {
     "symbol": "JNJ",
     "name": "Johnson & Johnson",
     "description": "Johnson & Johnson researches and develops, manufactures, and sells various products in the healthcare field worldwide.",
-    "basePrice": 156.7
+    "currentPrice": 156.7,
+    "previousPrice": 156.7
   },
   {
     "symbol": "WMT",
     "name": "Walmart Inc.",
     "description": "Walmart Inc. engages in the operation of retail, wholesale, and other units worldwide.",
-    "basePrice": 165.2
+    "currentPrice": 165.2,
+    "previousPrice": 165.2
   },
   {
     "symbol": "PG",
     "name": "Procter & Gamble",
     "description": "The Procter & Gamble Company provides branded consumer packaged goods worldwide.",
-    "basePrice": 158.45
+    "currentPrice": 158.45,
+    "previousPrice": 158.45
   },
   {
     "symbol": "MA",
     "name": "Mastercard Inc.",
-    "description": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products
+    "description": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products",
+    "currentPrice": 180.50,
+    "previousPrice": 180.50
+  }
+]

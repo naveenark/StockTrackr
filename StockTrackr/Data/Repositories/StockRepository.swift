@@ -34,6 +34,7 @@ final class StockRepository: StockRepositoryProtocol {
         self.dataSource = dataSource
         stocks = dataSource.getStocks()
         setupWebSocketListener()
+        observeConnectionForSimulation()
     }
 
     // MARK: - StockRepositoryProtocol -
@@ -44,7 +45,6 @@ final class StockRepository: StockRepositoryProtocol {
 
     func connect() {
         webSocketService.connect()
-        startPriceSimulation()
     }
 
     func disconnect() {
@@ -61,6 +61,18 @@ final class StockRepository: StockRepositoryProtocol {
             }
             .sink { [weak self] update in
                 self?.priceUpdateSubject.send(update)
+            }
+            .store(in: &cancellables)
+    }
+
+    private func observeConnectionForSimulation() {
+        webSocketService.connectionStatusPublisher
+            .sink { [weak self] status in
+                if status == .connected {
+                    self?.startPriceSimulation()
+                } else {
+                    self?.stopPriceSimulation()
+                }
             }
             .store(in: &cancellables)
     }
@@ -82,7 +94,9 @@ final class StockRepository: StockRepositoryProtocol {
             withTimeInterval: AppConfig.shared.appConfig.priceUpdateIntervalValue,
             repeats: true
         ) { [weak self] _ in
-            self?.generateAndSendPriceUpdate()
+            Task { @MainActor in
+                self?.generateAndSendPriceUpdate()
+            }
         }
     }
 
