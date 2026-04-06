@@ -5,7 +5,7 @@ import Foundation
 struct Stock: Identifiable, Equatable, Sendable, Codable {
     // MARK: - Properties -
 
-    let id: String
+    var id: String { symbol }
     let symbol: String
     let name: String
     var currentPrice: Double
