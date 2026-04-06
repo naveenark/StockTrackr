@@ -8,7 +8,10 @@
 
 /* Begin PBXBuildFile section */
 		6E5B884103E35FCDC10A3F35 /* StockTrackrTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8757C3D2A3449E4B96068DFE /* StockTrackrTests.swift */; };
+		7A7E874E2BFC6D45A1FCD9AF /* RetryPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = D27B86FD36B4DC7C1F38A7C4 /* RetryPolicy.swift */; };
+		82EDE817DEDEA0E6A5B18C84 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB3C57716D32BAA6634E8483 /* AppConfig.swift */; };
 		97BDF3605B509D87D808D1CA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E8096AC482D658D9B71082CA /* Assets.xcassets */; };
+		B8AB73A7883B6FFBC085CC20 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD3635A7CA9B6AE17392B084 /* NetworkMonitor.swift */; };
 		EABEE12C6B2A1EF2D2009710 /* StockTrackrApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E39404BDD7804D931AB77EB8 /* StockTrackrApp.swift */; };
 /* End PBXBuildFile section */
 
@@ -29,8 +32,11 @@
 		ADD5F3E3A7A5243FEC71A3D7 /* debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = debug.xcconfig; sourceTree = "<group>"; };
 		C07022DA6E85080A09632E12 /* stage.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = stage.xcconfig; sourceTree = "<group>"; };
 		C42C1319932519E452A3F8FA /* StockTrackrTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = StockTrackrTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D27B86FD36B4DC7C1F38A7C4 /* RetryPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetryPolicy.swift; sourceTree = "<group>"; };
+		DD3635A7CA9B6AE17392B084 /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
 		E39404BDD7804D931AB77EB8 /* StockTrackrApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StockTrackrApp.swift; sourceTree = "<group>"; };
 		E8096AC482D658D9B71082CA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EB3C57716D32BAA6634E8483 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
 		F805D4E33D40F08EF7249075 /* StockTrackr.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = StockTrackr.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -42,6 +48,15 @@
 				C42C1319932519E452A3F8FA /* StockTrackrTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		339678F2CB70E6DEF2F3742B /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				80FF717654C7DE13981FF18F /* Configuration */,
+				CBC88D9A6E479CF754C39A22 /* Networking */,
+			);
+			path = Core;
 			sourceTree = "<group>";
 		};
 		55A6FA3A457E3A47CBAD1396 /* StockTrackrTests */ = {
@@ -62,11 +77,20 @@
 			);
 			sourceTree = "<group>";
 		};
+		80FF717654C7DE13981FF18F /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				EB3C57716D32BAA6634E8483 /* AppConfig.swift */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
 		8AEDB4D5DD630D7E1A808D6A /* StockTrackr */ = {
 			isa = PBXGroup;
 			children = (
 				96E5AAEE3EEA6064BE39E8FE /* App */,
 				EBB3F0BD51DB471E91291A51 /* Resources */,
+				339678F2CB70E6DEF2F3742B /* Core */,
 			);
 			path = StockTrackr;
 			sourceTree = "<group>";
@@ -88,6 +112,15 @@
 				C07022DA6E85080A09632E12 /* stage.xcconfig */,
 			);
 			path = Configs;
+			sourceTree = "<group>";
+		};
+		CBC88D9A6E479CF754C39A22 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				DD3635A7CA9B6AE17392B084 /* NetworkMonitor.swift */,
+				D27B86FD36B4DC7C1F38A7C4 /* RetryPolicy.swift */,
+			);
+			path = Networking;
 			sourceTree = "<group>";
 		};
 		EBB3F0BD51DB471E91291A51 /* Resources */ = {
@@ -240,6 +273,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				82EDE817DEDEA0E6A5B18C84 /* AppConfig.swift in Sources */,
+				B8AB73A7883B6FFBC085CC20 /* NetworkMonitor.swift in Sources */,
+				7A7E874E2BFC6D45A1FCD9AF /* RetryPolicy.swift in Sources */,
 				EABEE12C6B2A1EF2D2009710 /* StockTrackrApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -401,6 +437,7 @@
 			baseConfigurationReference = 02AF615814887E37287B1E77 /* release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = StockTrackr/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -417,6 +454,7 @@
 			baseConfigurationReference = ADD5F3E3A7A5243FEC71A3D7 /* debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = StockTrackr/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -443,6 +481,7 @@
 			baseConfigurationReference = C07022DA6E85080A09632E12 /* stage.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = StockTrackr/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

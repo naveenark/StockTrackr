@@ -1,37 +1,13 @@
-# --- Xcode & System ---
-.DS_Store
-build/
-DerivedData/
-*.swp
-*.lock
-
-# --- XcodeGen specific ---
-# We ignore the generated project files to prevent merge conflicts.
+# Xcode Generated Files
 *.xcodeproj
 *.xcworkspace
+xcuserdata/
+DerivedData/
+build/
+
+# XcodeGen Specific
+# Ignore the hidden directory where XcodeGen stores its cache
 .xcodegen/
 
-# --- Swift Package Manager ---
-.build/
-Packages.resolved
-SwiftPM/
-
-# --- User specific ---
-xcuserdata/
-*.mode1v3
-*.mode2v3
-*.perspectivev3
-
-# --- Fastlane & Distribution ---
-fastlane/report.xml
-fastlane/Preview.html
-fastlane/screenshots
-fastlane/test_output
-*.ipa
-*.dSYM.zip
-*.dSYM
-
-# --- Environment Secrets ---
-# Ensure sensitive API keys or local overrides are never committed.
-.env
-*.local.xcconfig
+# System Files
+.DS_Store

@@ -14,3 +14,11 @@ CODE_SIGN_IDENTITY = iPhone Developer
 // Logging and diagnostics
 ENABLE_NS_ASSERTIONS = YES
 OTHER_SWIFT_FLAGS = $(inherited) -DDEBUG
+
+// Network endpoints
+WEBSOCKET_URL = wss:/$()/ws.postman-echo.com/raw
+
+// Pricing update behavior
+PRICE_UPDATE_INTERVAL = 1.0
+WEBSOCKET_PING_INTERVAL = 30.0
+MAX_RECONNECT_ATTEMPTS = 3
