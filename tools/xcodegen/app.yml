@@ -65,6 +65,7 @@ targets:
       - target: StockTrackr
     settings:
       base:
+        GENERATE_INFOPLIST_FILE: YES
         TEST_HOST: "$(BUILT_PRODUCTS_DIR)/StockTrackr.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/StockTrackr"
         BUNDLE_LOADER: "$(TEST_HOST)"
         PRODUCT_BUNDLE_IDENTIFIER: "$(PRODUCT_BUNDLE_IDENTIFIER).tests"
